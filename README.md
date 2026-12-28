@@ -101,6 +101,9 @@ Document Navigation
 - Zoom controls.
 - Paginated reading surfaces.
 
+<img width="1080" height="2400" alt="1000082389" src="https://github.com/user-attachments/assets/5793479d-ef7d-4a1c-98df-07323b6d46fd" />
+
+
 ---
 
 2. Spreadsheet Editor
@@ -147,6 +150,9 @@ Spreadsheet cells support configurable borders, including:
 Spreadsheet-to-PDF export supports table rendering, column sizing, header rows, landscape pages for wide tables, and pagination.
 
 Limitation: Complete Excel formula compatibility, advanced charting, and full desktop spreadsheet fidelity are not yet implemented.
+
+<img width="1080" height="2400" alt="1000082393" src="https://github.com/user-attachments/assets/26912b86-882d-4226-aefc-365b486041a5" />
+
 
 ---
 
@@ -220,6 +226,9 @@ OCR runs locally and can assist with extracting text from scanned PDF pages.
 
 Important: Some appearance-changing PDF operations use rasterized rendering. Full vector-preserving PDF object editing is not yet implemented.
 
+<img width="1080" height="2400" alt="1000082397" src="https://github.com/user-attachments/assets/552809fd-9926-461f-8aee-981284edc7e2" />
+
+
 ---
 
 5. CAD Drawing Editor
@@ -269,6 +278,9 @@ Arcs use a three-point drawing workflow to allow practical control of their radi
 DXF drawings can also be exported as visually rendered PDF documents rather than raw DXF text.
 
 Limitation: Full DWG editing, advanced CAD entity coverage, and complete compatibility with professional CAD software are not guaranteed.
+
+<img width="1080" height="2400" alt="1000082395" src="https://github.com/user-attachments/assets/52080b6e-f1e3-4fa8-a233-ddd6877235c4" />
+
 
 ---
 
@@ -339,6 +351,8 @@ Share / Send is available from three locations:
 3. Document Edit menu.
 
 Files are shared using a private Android content provider with temporary recipient access.
+
+<img width="1080" height="2400" alt="1000081476" src="https://github.com/user-attachments/assets/4a4ea15d-3b83-4ef6-96dd-940def00caf5" />
 
 ---
 
